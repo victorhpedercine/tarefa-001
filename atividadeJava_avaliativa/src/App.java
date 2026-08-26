@@ -3,7 +3,7 @@ public class App {
         String nome = "Victor";
         int idade = 18;
         String curso = "ciencias da computação";
-        int periodo = 1;
+        String periodo = "Primeiro Período";
         String status_da_matricula = "Ativa";
         
         System.out.println("Nome: " + nome);
